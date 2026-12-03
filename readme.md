@@ -3,6 +3,7 @@
 THIS IS A FORK OF https://github.com/tholman/long-doge-challenge
 The repository was forked, and a github page was made so as long as your school doesn't block github pages, you get the OG long doge
 
+ORIGINAL https://longdogechallenge.com/
 ---
 
 # Long Doge Challenge
